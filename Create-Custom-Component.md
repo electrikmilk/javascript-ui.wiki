@@ -1,3 +1,5 @@
+## Basic component
+
 Components are simply exported functions that pass a class instance that extends the jsUI `Element` class.
 
 ```javascript
