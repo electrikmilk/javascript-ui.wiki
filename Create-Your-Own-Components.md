@@ -18,7 +18,7 @@ class CustomComponent extends Element {
 }
 ```
 
-By extending `Element`, your component will inherit the standard methods that can be used on any `HTMLElement`. The CSS methods on every other component will be added as well, as `Element` extends the `Style` class, but you can of course add your own methods to your class, to add them for use with your component.
+By extending `Element`, your component will inherit the standard methods that can be used on any `HTMLElement`. The CSS methods on every other component will be added as well, as `Element` extends the `Style` class, but you can of course add your own methods to your class to add them for use with your component.
 
 ## Multiple element component
 
