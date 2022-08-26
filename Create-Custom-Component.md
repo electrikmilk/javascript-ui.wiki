@@ -20,7 +20,28 @@ class CustomComponent extends Element {
 
 By extending `Element`, your component will inherit the standard methods that can be used on any `HTMLElement`. The CSS methods on every other component will be added as well, as `Element` extends the `Style` class, but you can of course add your own methods to your class, to add them for use with your component.
 
-If you need to create more than one element for your component, use [document fragment](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) instead. Look at the built-in [Radio Group component](https://github.com/electrikmilk/jsUI/blob/master/components/RadioGroup.js) for an example.
+## Multiple element component
+
+If you need to create more than one element for your component, use [document fragment](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) instead.
+
+```javascript
+import {Element} from '../base/element.js';
+
+export function Custom() {
+	return new CustomComponent();
+}
+
+class CustomComponent extends Element {
+	constructor(name, options) {
+		const element = new DocumentFragment();
+		const tag = document.createElement('tag');
+		element.append(tag);
+                // and so on...
+		super(element);
+		this.element = element;
+	}
+}
+```
 
 The element property of your class is always expected to be an `HTMLElement` or `DocumentFragement`.
 
