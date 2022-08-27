@@ -24,3 +24,5 @@ Output HTML:
 <p style="color: red;">item 2</p>
 <p style="color: red;">item 3</p>
 ```
+
+You can also call the `view()` function more than once to update the UI as needed.
