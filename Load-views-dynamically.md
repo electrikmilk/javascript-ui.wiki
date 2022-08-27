@@ -22,16 +22,3 @@ window.onload = () => {
 	jsUI.view(loadedView)
 };
 ```
-
-
-Resulting HTML:
-
-```html
-<section>
-    <p style="color: green;">Hello, World!</p>
-</section>
-```
-
-Result in browser:
-
-![Example](https://i.imgur.com/8MgKcE4.png)
