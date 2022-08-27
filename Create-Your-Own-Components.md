@@ -3,7 +3,7 @@
 Components are simply exported functions that pass a class instance that extends the jsUI `Element` class.
 
 ```javascript
-import {Element} from '../base/element.js';
+import {Element} from '../src/element.js';
 
 export function Custom() {
 	return new CustomComponent();
@@ -25,7 +25,7 @@ By extending `Element`, your component will inherit the standard methods that ca
 If you need to create more than one element for your component, use [document fragment](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) instead.
 
 ```javascript
-import {Element} from '../base/element.js';
+import {Element} from '../src/element.js';
 
 export function Custom() {
 	return new CustomComponent();
@@ -43,14 +43,14 @@ class CustomComponent extends Element {
 }
 ```
 
-The element property of your class is always expected to be an `HTMLElement` or `DocumentFragement`.
+The `element` property of your class is always expected to be an `HTMLElement` or `DocumentFragement`.
 
 ## Accept child components
 
-To create a component that contains other components (like the [Div component](https://github.com/electrikmilk/jsUI/blob/master/components/Div.js) for example), simply except a `components` argument in your exported function, and pass it to your components class to set it as a `components` property.
+To create a component that contains other components (like the [Div component](https://github.com/electrikmilk/jsUI/blob/master/src/components/Div.js) for example), simply accept a `components` argument to your exported function, then pass it to your component class instance to set it as a `components` property. This will allow other components to be nested inside your component.
 
 ```javascript
-import {Element} from '../base/element.js';
+import {Element} from '../src/element.js';
 
 export function Custom(components) {
 	return new CustomComponent(components);
