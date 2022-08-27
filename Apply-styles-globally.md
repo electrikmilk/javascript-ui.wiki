@@ -1,6 +1,6 @@
 ## Apply to `<body>`
 
-If you want to apply a style to the `<body>`, simply add style methods to the `view()` function.
+If you want to apply a style to the document `<body>` tag, simply add style methods to the `view()` function.
 
 ```javascript
 jsUI.view([
