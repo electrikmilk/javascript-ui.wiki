@@ -1,4 +1,4 @@
-The view function only needs to be called when you are ready to display your UI, you can add as much or as little to the array of component functions before you call it.
+The `view()` function only needs to be called when you are ready to display your UI, you can add as much or as little to the array of component functions before you call it.
 
 ### Example
 
