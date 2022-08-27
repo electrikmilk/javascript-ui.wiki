@@ -17,8 +17,7 @@ jsUI.globalStyle('input, textarea')
 	.rounded('5px')
 	.border('#c7c7c7', '2px')
 	.paddings(['8px', '5px'])
-	.font('system')
-	.apply();
+	.font('system');
 ```
 
 ## Custom CSS
