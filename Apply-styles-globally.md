@@ -10,10 +10,10 @@ jsUI.view([
 
 ## Apply to elements
 
-If you want to apply a style to every instance of an element like you would in CSS, use the `styleElement()` function.
+If you want to apply a style to every instance of an element like you would in CSS, use the `globalStyle()` function.
 
 ```javascript
-jsUI.styleElement('input')
+jsUI.globalStyle('input')
 	.rounded('5px')
 	.border('#c7c7c7', '2px')
 	.paddings(['8px', '5px'])
