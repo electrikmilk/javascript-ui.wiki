@@ -20,7 +20,7 @@ jsUI.globalStyle('input, textarea')
 	.font('system');
 ```
 
-### Effects
+### State Selectors
 
 You can apply effects like `:hover`, `:active`, and `:focus` using the helper methods.
 
