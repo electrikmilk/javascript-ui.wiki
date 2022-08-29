@@ -2,9 +2,13 @@ Welcome to the jsUI wiki!
 
 ## Getting Started
 
+Install via NPM:
+
 ```console
 npm i javascript-ui
 ```
+
+Import and start with the `view()` function.
 
 ```javascript
 import * as jsUI from 'javascript-ui';
