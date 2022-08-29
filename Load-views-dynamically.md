@@ -4,8 +4,7 @@ You can define a view in one Javascript file, and load it into another where you
 
 `view.js`:
 ```javascript
-import {Section} from 'jsUI';
-import {Text} from 'jsUI';
+import {Section,Text} from 'jsUI';
 
 export default [
 	Section([
