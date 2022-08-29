@@ -33,7 +33,7 @@ jsUI.globalStyle('textarea')
 
 ## Custom CSS
 
-If you need to drill in further and apply your own custom CSS globally, use the `addCSS()` function.
+If you need to drill in further and apply your own raw CSS to the page, use the `addCSS()` function.
 
 ```javascript
 jsUI.addCSS({
