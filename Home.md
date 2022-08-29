@@ -2,8 +2,12 @@ Welcome to the jsUI wiki!
 
 ## Getting Started
 
+```console
+npm i javascript-ui
+```
+
 ```javascript
-import * as jsUI from 'jsUI';
+import * as jsUI from 'javascript-ui';
 
 jsUI.view([
 	// components...
@@ -13,7 +17,7 @@ jsUI.view([
 To use the built-in components, simply import them.
 
 ```javascript
-import {Section, Text} from 'jsUI';
+import {Section, Text} from 'javascript-ui';
 ```
 
 ## Set Accent and Icon
