@@ -27,7 +27,7 @@ window.onload = () => {
 
 ## With other components
 
-`header.js`:
+`nav.js`:
 ```javascript
 import {Header,Text} from 'jsUI';
 
@@ -41,7 +41,7 @@ export default [
 `index.js`:
 ```javascript
 import * as jsUI from 'jsUI';
-import * as Nav from './view.js'
+import * as Nav from './nav.js'
 
 window.onload = () => {
     jsUI.view([
