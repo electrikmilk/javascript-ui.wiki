@@ -1,15 +1,15 @@
-## Basic element
+## Basic components
 
-Elements are simply exported functions that pass a class instance that extends the jsUI `Element` class.
+Components are simply exported functions that pass a class instance that extends the jsUI `Element` class.
 
 ```javascript
-import {Element} from '../src/element.js';
+import {Element} from 'jsUI';
 
 export function Custom() {
-	return new CustomElement();
+	return new CustomComponent();
 }
 
-class CustomElement extends Element {
+class CustomComponent extends Element {
 	constructor() {
 		const element = document.createElement('tag');
 		super(element);
@@ -25,13 +25,13 @@ By extending `Element`, your element will inherit the standard methods that can 
 If you need to create a group of elements for your element, use [document fragment](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) instead.
 
 ```javascript
-import {Element} from '../src/element.js';
+import {Element} from 'jsUI';
 
 export function Custom() {
 	return new CustomComponent();
 }
 
-class CustomElement extends Element {
+class CustomComponent extends Element {
 	constructor(name, options) {
 		const element = new DocumentFragment();
 		const tag = document.createElement('tag');
@@ -47,10 +47,10 @@ The `element` property of your class is always expected to be an `HTMLElement` o
 
 ## Accept child components
 
-To create an element that can contain other elements (like the [Div element](https://github.com/electrikmilk/jsUI/blob/master/src/components/Div.js) for example), simply accept a `components` argument to your exported function, then pass it to your element class instance to set it as a `components` property. This will allow other elements to be nested inside your element.
+To create a component that can contain other components, simply accept a `components` argument to your exported function, then pass it to the class instance you create to set it as a `components` property. This will allow other components to be nested inside your component.
 
 ```javascript
-import {Element} from '../src/element.js';
+import {Element} from 'jsUI';
 
 export function Custom(components) {
 	return new CustomElement(components);
