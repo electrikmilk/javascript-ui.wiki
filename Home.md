@@ -25,6 +25,8 @@ jsUI.accentColor('#924ff0');
 jsUI.icon('icon.png');
 ```
 
+## Minimum HTML
+
 This is the minimum HTML required for a jsUI app:
 
 ```html
