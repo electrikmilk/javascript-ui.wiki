@@ -25,7 +25,7 @@ jsUI.globalStyle('input, textarea')
 You can apply effects like `:hover`, `:active`, and `:focus` using the helper methods.
 
 ```javascript
-jsUI.globalStyle('textarea')
+jsUI.globalStyle('input, textarea')
     .hover((e) => e
         .borderColor('darkgray)
     )
