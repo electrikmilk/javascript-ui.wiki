@@ -3,7 +3,7 @@
 To apply styles to a component, simply add the corresponding method using dot notation.
 
 ```javascript
-Element()
+Component()
     .propertyMethod()
 ```
 
