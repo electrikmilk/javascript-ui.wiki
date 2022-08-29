@@ -13,7 +13,7 @@ Some components accept arguments, like `Text()`, `Hyperlink()`, `Button()`, etc.
 
 ```javascript
 Hyperlink("Link Text")
-    .url('https://example.com')
+    .URL("https://example.com")
 ```
 
 ### Nesting components
