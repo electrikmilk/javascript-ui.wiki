@@ -10,7 +10,7 @@ jsUI.view([
 
 ## Apply to elements
 
-If you want to apply a style to every instance of an element like you would in CSS, but using the CSS methods, use the `globalStyle()` function.
+If you want to apply styles to every instance of a component like you would in CSS, but using the style methods, use the `globalStyle()` function.
 
 ```javascript
 jsUI.globalStyle('input, textarea')
@@ -20,9 +20,20 @@ jsUI.globalStyle('input, textarea')
 	.font('system');
 ```
 
+### Effects
+
+You can apply effects like `:hover`, `:active`, and `:focus` using the helper methods.
+
+```javascript
+jsUI.globalStyle('textarea')
+    .hover((e) => e
+        .borderColor('darkgray)
+    )
+```
+
 ## Custom CSS
 
-If you need to drill in further and apply your own custom CSS globally use the `addCSS()` function.
+If you need to drill in further and apply your own custom CSS globally, use the `addCSS()` function.
 
 ```javascript
 jsUI.addCSS({
