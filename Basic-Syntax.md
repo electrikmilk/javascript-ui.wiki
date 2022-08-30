@@ -1,3 +1,16 @@
+## Components
+
+Components are functions stacked on top of each other in an array separated by commas.
+
+```javascript
+jsUI.view([
+    Component(),
+    Component(),
+    // …
+]);
+```
+
+
 ## Styling
 
 To apply styles to a component, simply add the corresponding method using dot notation.
@@ -13,7 +26,7 @@ Some components accept arguments, like `Text()`, `Hyperlink()`, `Button()`, etc.
 
 ```javascript
 Hyperlink("Link Text")
-    .URL("https://example.com")
+    .url("https://example.com")
 ```
 
 ### Nesting components
