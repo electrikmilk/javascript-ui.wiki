@@ -32,15 +32,3 @@ jsUI.globalStyle('input, textarea')
     )
     .disableResize()
 ```
-
-## Custom CSS
-
-If you need to drill in further and apply your own raw CSS to the page, use the `addCSS()` function.
-
-```javascript
-jsUI.addCSS({
-	'selector': {
-		'property': 'value'
-	}
-});
-```
