@@ -16,15 +16,23 @@ jsUI.router([
 ## Route Parameters
 
 ### `url`
+_Required_
+
 The url of the page. This should always be prefixed with a forward slash.
 
 ### `title`
+_Optional (but recommended)_
+
 The title of the page.
 
 ### `name`
+_Optional (but recommended)_
+
 Name of the route you can refer to this later using the `routeTo()` or `route()` functions.
 
 ### `view`
+_Required_
+
 Takes an array of jsUI elements or single jsUI element.
 
 ## Functions
