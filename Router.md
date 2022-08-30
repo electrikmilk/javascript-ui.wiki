@@ -1,4 +1,4 @@
-jsUI comes with a built-in router to allow you to separate your views into javascript files like pages, with one javascript file dictating to the jsUI router where all of this content should go.
+jsUI comes with a built-in router to allow you to separate your views into javascript files like pages, with one javascript file dictating routes to the jsUI router.
 
 ```javascript
 import * as jsUI from 'javascript-ui';
