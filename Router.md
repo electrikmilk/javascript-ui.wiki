@@ -43,7 +43,7 @@ The `Hyperlink()` element has a `route()` method that you supply a route name to
 
 ### `route(name: string)`
 
-This function takes the name of a route and returns the url of the route with that name. Returns a '#' if the route does not exist.
+This function takes the name of a route and returns the url of the route with that name. Returns false if the route does not exist.
 
 ### `routeTo(name: string)`
 
