@@ -23,7 +23,7 @@ The url of the page. This should always be prefixed with a forward slash.
 ### `title`
 _Optional (but recommended)_
 
-The title of the page.
+The title of the page. This will update the `<title>` tag.
 
 ### `name`
 _Optional (but recommended)_
