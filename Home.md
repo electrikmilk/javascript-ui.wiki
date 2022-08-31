@@ -31,4 +31,12 @@ jsUI has built-in functions to apply an accent color to the outlines, selection 
 ```javascript
 jsUI.accentColor('#924ff0');
 jsUI.icon('icon.png');
+
+// or after to the view() or router() function...
+
+jsUI.view([
+    // ...
+])
+    .accentColor('#924ff0')
+    .icon('icon.png');
 ```
