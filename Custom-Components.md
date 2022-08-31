@@ -43,7 +43,7 @@ class CustomComponent extends Element {
 }
 ```
 
-The `element` property of your class is always expected to be an `HTMLElement` or `DocumentFragement`.
+The `element` property of your class is always expected to be an `HTMLElement` or `DocumentFragment`. Do not use DocumentFragment for only one element.
 
 ## Accept child components
 
