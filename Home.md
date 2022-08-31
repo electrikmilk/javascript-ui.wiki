@@ -26,7 +26,7 @@ import {Section, Text} from 'javascript-ui';
 
 ## Set Accent and Icon
 
-jsUI has built in functions to apply an accent color to the outlines, selection highlighting, and text cursor. It also has a function to apply an icon to the `apple-touch-icon` and `icon` `<link>` tags. The idea with jsUI, is that you touch as little CSS and HTML as possible.
+jsUI has built-in functions to apply an accent color to the outlines, selection highlighting, and text cursor. It also has a function to apply an icon to the `apple-touch-icon` and `icon` `<link>` tags. The idea with jsUI, is that you touch as little CSS and HTML as possible.
 
 ```javascript
 jsUI.accentColor('#924ff0');
