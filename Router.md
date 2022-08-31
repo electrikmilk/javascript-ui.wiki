@@ -18,7 +18,7 @@ jsUI.router([
 ### `url`
 _Required_
 
-The url of the page. This should always be prefixed with a forward slash.
+The URL of the page. This should always be prefixed with a forward slash.
 
 ### `title`
 _Optional (but recommended)_
@@ -33,17 +33,17 @@ Name of the route you can refer to this later using the `routeTo()` or `route()`
 ### `view`
 _Required_
 
-Takes an array of jsUI elements or single jsUI element.
+Takes an array of jsUI elements or a single jsUI element.
 
 ## Functions
 
 ### `Hyperlink().route(name: string)`
 
-The `Hyperlink()` element has a `route()` method that you supply a route name to assign the url of the route with that name.
+The `Hyperlink()` element has a `route()` method that takes a route name as its argument to assign the URL of the route with that name.
 
 ### `route(name: string)`
 
-This function takes the name of a route and returns the url of the route with that name. Returns false if the route does not exist.
+This function takes the name of a route and returns the URL of the route with that name. Returns false if the route does not exist.
 
 ### `routeTo(name: string)`
 
