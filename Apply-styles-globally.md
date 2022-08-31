@@ -6,6 +6,11 @@ If you want to apply a style to the document `<body>` tag, simply add style meth
 jsUI.view([
     // ...
 ]).font('system')
+
+// or router
+jsUI.router([
+    // ...
+]).font('system')
 ```
 
 ## Apply to elements
