@@ -32,22 +32,3 @@ jsUI has built-in functions to apply an accent color to the outlines, selection 
 jsUI.accentColor('#924ff0');
 jsUI.icon('icon.png');
 ```
-
-## Minimum HTML
-
-This is the minimum HTML required for a jsUI app:
-
-```html
-<!doctype html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<title>Initial Title</title>
-
-	<!-- Import jsUI -->
-</head>
-<body>
-
-</body>
-</html>
-```
