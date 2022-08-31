@@ -12,14 +12,18 @@ jsUI.addCSS({
 });
 ```
 
-## Raw HTML
-
-If you need to drill in further and apply your own raw HTML to the page, use the `Tag()` element. To apply custom attributes use the `attribute()` method. You can also apply custom CSS properties using the `property()` method.
+You can also apply custom CSS properties to elements using the `property()` method.
 
 ```javascript
-jsUI.view([
-    Tag('div')
+Component()
+        .property('property','value')
+```
+
+## Raw HTML
+
+If you need to drill in further and apply your own raw HTML to the page, use the `Tag()` element. To apply custom attributes to the element, use the `attribute()` method.
+
+```javascript
+Tag('div')
         .attribute('attribute','value')
-        .property('property','value');
-]);
 ```
