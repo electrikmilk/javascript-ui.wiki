@@ -4,7 +4,7 @@ You can define a view in one Javascript file, and load it into another where you
 
 `view.js`:
 ```javascript
-import {Section,Text} from 'jsUI';
+import {Section,Text} from 'javascript-ui';
 
 export default [
 	Section([
@@ -16,7 +16,7 @@ export default [
 
 `index.js`:
 ```javascript
-import * as jsUI from 'jsUI';
+import * as jsUI from 'javascript-ui';
 import * as loadedView from './view.js'
 
 window.onload = () => {
@@ -28,7 +28,7 @@ window.onload = () => {
 
 `nav.js`:
 ```javascript
-import {Header,Text} from 'jsUI';
+import {Header,Text} from 'javascript-ui';
 
 export default [
 	Header([
@@ -39,7 +39,7 @@ export default [
 
 `index.js`:
 ```javascript
-import * as jsUI from 'jsUI';
+import * as jsUI from 'javascript-ui';
 import * as Nav from './nav.js'
 
 window.onload = () => {
