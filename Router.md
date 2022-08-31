@@ -48,3 +48,7 @@ This function takes the name of a route and returns the URL of the route with th
 ### `routeTo(name: string)`
 
 This function tells the router to change the current route to the route with that name.
+
+### `get(key: string)`
+
+This function returns url parameters by key. (e.g. example.com/?key=value)
