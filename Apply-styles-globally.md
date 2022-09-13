@@ -36,7 +36,7 @@ jsUI.globalStyle('input, textarea')
     .hover((e) => e
         .borderColor('darkgray)
     )
-    .disableResize()
+    .rounded('5px');
 ```
 
 ## Create components
