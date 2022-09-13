@@ -38,3 +38,36 @@ jsUI.globalStyle('input, textarea')
     )
     .disableResize()
 ```
+
+## Create components
+
+You can also create custom components that return a custom version of another component.
+
+`CustomButton.js`:
+```javascript
+import {Button} from 'javascript-ui';
+
+export function CustomButton(label) {
+    return Button(label)
+    	       .rounded('5px')
+	       .border('#c7c7c7', '2px')
+	       .paddings(['8px', '5px'])
+	       .font('system')
+	       .onClick( () => {
+	           // do something...
+	       });
+}
+```
+
+`index.js`:
+```javascript
+import * as jsUI from 'javascript-ui';
+import {CustomButton} from 'CustomButton.js'
+
+window.onload = () => {
+	jsUI.view([
+            CustomButton('Button Text')
+            // ...
+        ])
+};
+```
