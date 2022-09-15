@@ -111,6 +111,16 @@ Result:
 Spinner('30px', 'dodgerblue')
 ```
 
+## TextEditor
+
+`TextEditor()` abstracts the `contenteditable` attribute.
+
+```javascript
+TextEditor([
+    // Any component here is now editable
+])
+```
+
 ## Spacers
 
 Spacers simply take up empty space. Use the optional `number` argument to specify how much space they should take up.
