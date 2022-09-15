@@ -1,0 +1,91 @@
+Many of the components in jsUI parallel a native HTML tag. At this time some may be work in progress but the idea is that they are all up to official specification.
+
+For example:
+
+```javascript
+// Note that this component excepts the most common attribute as it's argument, src. However, the corresponding src() method is still available.
+Image('domo.png')
+```
+
+Is the same as:
+
+```html
+<img src="domo.png"/>
+```
+
+The methods you can chain off of these components will either be general like `id()` for example, or specific to that component like `src()` for example.
+
+---
+
+However, components allow the opportunity to abstract things like dropdowns, spinners, stacks, views, etc.
+
+## Dropdown
+
+`<select>` and `<option>` tags are abstracted into the `Dropdown()` component.
+
+```javascript
+Dropdown({
+     '1': 'Item 1',
+     '2': 'Item 2'
+})
+```
+
+Result:
+
+```html
+<select>
+    <option value="1">Item 1</option>
+    <option value="2">Item 2</option>
+</select>
+```
+
+You can even use the `<optgroup>` tag like so:
+
+```javascript
+Dropdown({
+     'Group 1': {
+         '1': 'Item 1',
+         '2': 'Item 2'
+     },
+     'Group 2': {
+         '3': 'Item 3',
+         '4': 'Item 4'
+     }
+})
+```
+
+Result:
+
+```html
+<select>
+    <optgroup label="Group 1">
+        <option value="1">Item 1</option>
+        <option value="2">Item 2</option>
+    </optgroup>
+    <optgroup label="Group 2">
+        <option value="3">Item 3</option>
+        <option value="4">Item 4</option>
+    </optgroup>
+</select>
+```
+
+## Radio & Checkbox Groups
+
+Groups of checkboxes/radios and labels are abstracted into the `RadioGroup()` and `CheckBoxGroup()` components.
+
+```javascript
+RadioGroup('radioGroup', {
+    'yes': 'Yes',
+    'no': 'No'
+})
+```
+
+Result:
+
+```html
+<input type="radio" id="yes" name="radioGroup">
+<label for="yes">Yes</label>
+
+<input type="radio" id="no" name="radioGroup">
+<label for="no">No</label></div>
+```
