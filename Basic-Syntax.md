@@ -35,7 +35,7 @@ The other type of argument is an array of components which means that that compo
 
 ```javascript
 Div([
-    Text("Text")
+    Paragraph("Text")
 ])
 ```
 Resulting HTML:
