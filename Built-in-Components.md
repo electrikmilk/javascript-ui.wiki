@@ -5,7 +5,7 @@ So this:
 ```javascript
 // Note that this component excepts the most common attribute as it's argument, src. However, the corresponding src() method is still available.
 Image('domo.png')
-        .caption("Caption")
+    .caption("Caption")
 ```
 
 Is the same as this:
