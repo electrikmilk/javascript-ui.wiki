@@ -2,6 +2,12 @@ Events are on all components and allow you to trigger something when an event oc
 
 The returned `e` is the component, meaning you can chain methods to this component that will be triggered when the event fires.
 
+```
+Component()
+    .onClick( (e ) => e
+        .rotate()
+    )
+
 ## Interaction Events
 
 - `onLoad( (e) => e )`
