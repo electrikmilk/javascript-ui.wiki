@@ -1,4 +1,4 @@
-Welcome to the jsUI wiki! I make jsUI and continue to make jsUI because it's fun and because I feel like I discover more and more uses for it the more I work on it as I've come to find it's very hackable.
+Welcome to the jsUI wiki!
 
 ## Getting Started
 
