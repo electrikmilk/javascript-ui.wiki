@@ -101,3 +101,11 @@ Result:
 <input type="checkbox" id="that" name="that">
 <label for="that">That</label></div>
 ```
+
+## Spinner
+
+Spinner() is a progress indicator component made using CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
+
+```javascript
+Spinner('30px', 'dodgerblue')
+```
