@@ -113,7 +113,7 @@ Spinner('30px', 'dodgerblue')
 
 ## Spacers
 
-Spacers simply take up empty space. You can specify how much space they should take up.
+Spacers simply take up empty space. Use the optional `number` argument to specify how much space they should take up.
 
 ### Spacer
 
