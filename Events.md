@@ -4,7 +4,7 @@ The returned `e` is the component, meaning you can chain methods to this compone
 
 ```javascript
 Component()
-    .onClick( (e ) => e
+    .onClick( (e) => e
         .rotate()
     )
 ```
