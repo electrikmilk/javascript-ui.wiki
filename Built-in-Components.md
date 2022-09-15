@@ -104,8 +104,72 @@ Result:
 
 ## Spinner
 
-Spinner() is a progress indicator component made using CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
+`Spinner()` is a progress indicator component made using CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
 
 ```javascript
 Spinner('30px', 'dodgerblue')
+```
+
+## Spacers
+
+Spacers simply take up empty space. You can specify how much space they should take up.
+
+### Spacer
+
+A `Spacer()` takes up vertical space.
+
+```javascript
+Spacer(number)
+```
+
+### HSpacer
+
+An `HSpacer()` takes up horizontal space.
+
+```javascript
+HSpacer(number)
+```
+
+## Stacks
+
+Stacks are useful automatic grid containers. They automatically set a grid based on the number of components in the stack.
+
+### HStack
+
+A `HStack()` stacks components inside of it horizontally.
+
+```javascript
+HStack([
+    // ...
+])
+```
+
+### VStack
+
+A `VStack()` stacks components inside of it vertically.
+
+```javascript
+VStack([
+    // ...
+])
+```
+
+## Views
+
+### ScrollView
+
+A `ScrollView()` essentially abstracts this:
+
+```html
+<div style="overflow: scroll;">
+    <!-- -->
+</div>
+```
+
+With `ScrollView()`, you either set a fixed height using the `height()` method, or put it inside of a fixed container. It has an optional argument after it's components `auto`, which by default is true and sets if the scrollbar should be shown always or automatically when needed.
+
+```javascript
+ScrollView([
+    // ...
+], auto: bool)
 ```
