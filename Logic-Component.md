@@ -2,11 +2,13 @@
 
 `If` is an object with the following methods
 
-- `DeviceMobile()`
-- `DeviceNotMobile()`
-- `DeviceSmall()`
-- `DeviceMedium()`
-- `DeviceLarge()`
+- `True(condition, components)`
+- `False(condition, components)`
+- `DeviceMobile(components)`
+- `DeviceNotMobile(components)`
+- `DeviceSmall(components)`
+- `DeviceMedium(components)`
+- `DeviceLarge(components)`
 
 **Example:**
 
