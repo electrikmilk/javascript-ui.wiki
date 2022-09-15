@@ -6,9 +6,9 @@ If you need to drill in further and apply your own raw CSS to the page, use the 
 
 ```javascript
 jsUI.addCSS({
-	'selector': {
-		'property': 'value'
-	}
+    'selector': {
+        'property': 'value'
+    }
 });
 ```
 
@@ -25,5 +25,5 @@ If you need to drill in further and apply your own raw HTML to the page, use the
 
 ```javascript
 Tag('div')
-        .attribute('attribute','value')
+    .attribute('attribute','value')
 ```
