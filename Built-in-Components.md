@@ -1,6 +1,6 @@
 Many of the components in jsUI parallel a native HTML tag. Liberties are taken with naming components and their methods, but most parallel the official specifications.
 
-For example:
+So this:
 
 ```javascript
 // Note that this component excepts the most common attribute as it's argument, src. However, the corresponding src() method is still available.
@@ -8,7 +8,7 @@ Image('domo.png')
         .caption("Caption")
 ```
 
-Is the same as:
+Is the same as this:
 
 ```html
 <img src="domo.png" alt="Caption"/>
