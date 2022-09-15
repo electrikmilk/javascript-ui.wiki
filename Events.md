@@ -14,12 +14,12 @@ Component()
 - `onLoad( (c) => c )`
 - `onClick( (c) => c )`
 - `onChange( (c) => c )`
-- `onHover( (c) => c, (c) => c )` callbacks for the mouse entering and leaving
+- `onHover( (c) => c, (c) => c )` - Callbacks for the mouse entering and leaving
 - `onFocus( (c) => c )`
 - `onBlur( (c) => c )`
 - `onDoubleClick( (c) => c )`
 - `onError( (c) => c )`
-- `onKeypress( (c) => c )`
+- `onKeypress( (c) => c )` - Meant for use with the `TextInput()`, `TextBox()`, etc.
 
 ## Screen Size Events
 
