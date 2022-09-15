@@ -8,7 +8,7 @@ Image('domo.png')
     .caption("Caption")
 ```
 
-Is the same as this:
+Just renders to this:
 
 ```html
 <img src="domo.png" alt="Caption"/>
