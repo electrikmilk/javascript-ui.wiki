@@ -88,6 +88,13 @@ CheckBoxGroup({
 Result:
 
 ```html
+
+<input type="radio" id="yes" name="radioGroup">
+<label for="yes">Yes</label>
+
+<input type="radio" id="no" name="radioGroup">
+<label for="no">No</label>
+
 <input type="checkbox" id="this" name="this">
 <label for="this">This</label>
 
