@@ -15,6 +15,9 @@
 ```javascript
 // ...
 Div([
+    If.True((variable === true), [
+        Paragraph("Hey! 'variable' evaluates to true :)")
+    ])
     If.DeviceMobile([
         Paragraph("Hello, Mobile User :)")
     ])
