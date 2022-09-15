@@ -1,16 +1,17 @@
-Many of the components in jsUI parallel a native HTML tag. At this time some may be work in progress but the idea is that they are all up to official specification.
+Many of the components in jsUI parallel a native HTML tag. Liberties are taken with naming methods, but most parallel the tag they create.
 
 For example:
 
 ```javascript
 // Note that this component excepts the most common attribute as it's argument, src. However, the corresponding src() method is still available.
 Image('domo.png')
+        .caption("Caption")
 ```
 
 Is the same as:
 
 ```html
-<img src="domo.png"/>
+<img src="domo.png" alt="Caption"/>
 ```
 
 The methods you can chain off of these components will either be general like `id()` for example, or specific to that component like `src()` for example.
