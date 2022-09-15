@@ -39,7 +39,7 @@ jsUI.globalStyle('input, textarea')
     .rounded('5px');
 ```
 
-## Create components
+## Repurpose components
 
 You can also create custom components that return a custom version of another component.
 
