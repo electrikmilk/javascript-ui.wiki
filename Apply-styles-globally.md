@@ -41,7 +41,7 @@ jsUI.globalStyle('input, textarea')
 
 ## Repurpose components
 
-You can also create custom components that return a custom version of another component.
+You can also create custom components that return a customized version of another component.
 
 `CustomButton.js`:
 ```javascript
