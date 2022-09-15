@@ -14,7 +14,7 @@ Just renders to this:
 <img src="domo.png" alt="Caption"/>
 ```
 
-The methods you can chain off of these components will either be general like `id()` for example, or specific to that component like `src()` for example.
+The methods you can chain off of these components will either be general like `id()`, or specific to that component like `src()` for example.
 
 ---
 
