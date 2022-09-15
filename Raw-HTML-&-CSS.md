@@ -16,7 +16,7 @@ You can also apply custom CSS properties to elements using the `property()` meth
 
 ```javascript
 Component()
-        .property('property','value')
+    .property('property','value')
 ```
 
 ## Raw HTML
