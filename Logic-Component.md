@@ -1,3 +1,5 @@
+This component provides methods of adding conditional rendering logic.
+
 ## If
 
 `If` is an object with the following methods
