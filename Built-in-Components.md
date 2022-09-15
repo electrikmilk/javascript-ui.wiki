@@ -155,6 +155,16 @@ VStack([
 ])
 ```
 
+### GridStack
+
+A `GridStack()` stacks components inside of it in a grid. This means components are stacked inline with each other evenly. Optionally you can specify the minimum space each item should take up in the grid using the `min` argument, additionally you can specify if the grid should be `fit` or `fill` using the `type` argument. Just like any other grid component, chain the `gap()` method to put a gap between the grid items.
+
+```javascript
+GridStack([
+    // ...
+], min, type)
+```
+
 ## Views
 
 ### ScrollView
