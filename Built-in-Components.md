@@ -1,4 +1,4 @@
-Many of the components in jsUI parallel a native HTML tag. Liberties are taken with naming methods, but most parallel the tag they create.
+Many of the components in jsUI parallel a native HTML tag. Liberties are taken with naming components and their methods, but most parallel the official specifications.
 
 For example:
 
