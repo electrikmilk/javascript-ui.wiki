@@ -26,19 +26,6 @@ jsUI.globalStyle('input, textarea')
 	.font('system');
 ```
 
-## State Selectors
-
-You can apply effects like `:hover`, `:active`, and `:focus` using the helper methods. This can be chained along with methods that define the initial style.
-
-```javascript
-jsUI.globalStyle('input, textarea')
-    .border('gray','2px')
-    .hover((e) => e
-        .borderColor('darkgray)
-    )
-    .rounded('5px');
-```
-
 ## Repurpose components
 
 You can also create custom components that return a customized version of another component.
