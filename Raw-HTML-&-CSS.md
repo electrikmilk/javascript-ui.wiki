@@ -15,7 +15,7 @@ jsUI.addCSS({
 You can also apply custom CSS properties to elements using the `property()` method.
 
 ```javascript
-Component()
+Element()
     .property('property','value')
 ```
 
