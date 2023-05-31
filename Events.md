@@ -28,3 +28,16 @@ These events are triggered by screen size changes using standard screen size rat
 - `onDeviceSmall( (c) => c )`
 - `onDeviceMedium( (c) => c )`
 - `onDeviceLarge( (c) => c )`
+
+## State Selectors
+
+You can apply effects like `:hover`, `:active`, and `:focus` using the helper methods. This can be chained along with methods that define the initial style.
+
+```javascript
+jsUI.globalStyle('input, textarea')
+    .border('gray','2px')
+    .hover((e) => e
+        .borderColor('darkgray)
+    )
+    .rounded('5px');
+```
