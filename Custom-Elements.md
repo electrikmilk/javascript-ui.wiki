@@ -1,15 +1,15 @@
-## Basic components
+## Basic elements
 
-Components are simply exported functions that pass a class instance that extends the jsUI `Element` class.
+Elements are simply exported functions that pass a class instance that extends the jsUI `Element` class.
 
 ```javascript
 import {Element} from 'javascript-ui';
 
 export function Custom() {
-	return new CustomComponent();
+	return new CustomElement();
 }
 
-class CustomComponent extends Element {
+class CustomElement extends Element {
 	constructor() {
 		const element = document.createElement('tag');
 		super(element);
@@ -20,7 +20,7 @@ class CustomComponent extends Element {
 
 By extending `Element`, your element will inherit the standard methods that can be used on any `HTMLElement`. The CSS methods on every other Element will be added as well, as `Element` extends the `Style` class, but you can of course add your own methods to your class to add them for use with your element.
 
-## Multiple element component
+## Multiple node element
 
 If you need to create a group of elements for your element, use [document fragment](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) instead.
 
@@ -45,23 +45,23 @@ class CustomComponent extends Element {
 
 The `element` property of your class is always expected to be an `HTMLElement` or `DocumentFragment`. Do not use DocumentFragment for only one element.
 
-## Accept child components
+## Accept child elements
 
-To create a component that can contain other components, simply accept a `components` argument to your exported function, then pass it to the class instance you create to set it as a `components` property. This will allow other components to be nested inside your component.
+To create an element that can contain other elements, simply accept an `elements` argument to your exported function, then pass it to the class instance you create to set it as an `elements` property. This will allow other elements to be nested inside your element.
 
 ```javascript
 import {Element} from 'javascript-ui';
 
-export function Custom(components) {
-	return new CustomElement(components);
+export function Custom(elements) {
+	return new CustomElement(elements);
 }
 
 class CustomElement extends Element {
-	constructor(components) {
+	constructor(elements) {
 		const element = document.createElement('tag');
 		super(element);
 		this.element = element;
-                this.components = components;
+                this.components = elements;
 	}
 }
 ```
