@@ -1,9 +1,9 @@
-Events are on all components and allow you to trigger something when an event occurs for the component.
+Events are on all elements and allow you to trigger something when an event occurs for the element.
 
-The returned `c` is the component, meaning you can chain methods to this component that will be triggered when the event fires.
+The returned `c` is the element, meaning you can chain methods to this element that will be triggered when the event fires.
 
 ```javascript
-Component()
+Element()
     .onClick( (c) => c
         .rotate()
     )
