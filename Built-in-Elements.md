@@ -1,9 +1,9 @@
-Many of the components in jsUI parallel a native HTML tag. Liberties are taken with naming components and their methods, but most parallel the official specifications.
+Many of the elements in jsUI parallel a native HTML tag. Liberties are taken with naming elements and their methods, but most parallel the official specifications.
 
 So this:
 
 ```javascript
-// Note that this component excepts the most common attribute as it's argument, src. However, the corresponding src() method is still available.
+// Note that Image() excepts the most common attribute as its argument, src. However, the corresponding src() method is still available.
 Image('domo.png')
     .caption("Caption")
 ```
@@ -14,15 +14,15 @@ Just renders to this:
 <img src="domo.png" alt="Caption"/>
 ```
 
-The methods you can chain off of these components will either be general like `id()`, or specific to that component like `src()` for example.
+The methods you can chain off of these elements will either be general like `id()`, or specific to that element like `src()` for example.
 
 ---
 
-However, components allow the opportunity to abstract things like dropdowns, spinners, stacks, views, etc.
+However, elements allow the opportunity to abstract things like dropdowns, spinners, stacks, views, etc.
 
 ## Dropdown
 
-`<select>` and `<option>` tags are abstracted into the `Dropdown()` component.
+`<select>` and `<option>` tags are abstracted into the `Dropdown()` element.
 
 ```javascript
 Dropdown({
@@ -72,7 +72,7 @@ Result:
 
 ## Radio & Checkbox Groups
 
-Groups of checkboxes/radios and labels are abstracted into the `RadioGroup()` and `CheckBoxGroup()` components.
+Groups of checkboxes/radios and labels are abstracted into the `RadioGroup()` and `CheckBoxGroup()` elements.
 
 ```javascript
 RadioGroup('radioGroup', {
@@ -105,7 +105,7 @@ Result:
 
 ## Spinner
 
-`Spinner()` is a progress indicator component made using CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
+`Spinner()` is a progress indicator element made using CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
 
 ```javascript
 Spinner('30px', 'dodgerblue')
@@ -130,7 +130,7 @@ Spacers simply take up empty space. Use the optional `number` argument to specif
 A `Spacer()` takes up vertical space.
 
 ```javascript
-Spacer(number)
+Spacer(number = 1)
 ```
 
 ### HSpacer
@@ -138,16 +138,16 @@ Spacer(number)
 An `HSpacer()` takes up horizontal space.
 
 ```javascript
-HSpacer(number)
+HSpacer(number = 1)
 ```
 
 ## Stacks
 
-Stacks are useful automatic grid containers. They automatically set a grid based on the number of components in the stack.
+Stacks are useful automatic grid containers. They automatically set a grid based on the number of elements in the stack.
 
 ### HStack
 
-A `HStack()` stacks components inside of it horizontally.
+An `HStack()` stacks elements inside of it horizontally.
 
 ```javascript
 HStack([
@@ -157,7 +157,7 @@ HStack([
 
 ### VStack
 
-A `VStack()` stacks components inside of it vertically.
+A `VStack()` stacks elements inside of it vertically.
 
 ```javascript
 VStack([
@@ -167,13 +167,13 @@ VStack([
 
 ### GridStack
 
-A `GridStack()` stacks components inside of it in a grid. This means components are stacked inline with each other evenly.
+A `GridStack()` stacks elements inside of it in a grid. This means elements are stacked inline with each other evenly.
 
 Optionally you can specify the minimum space each item should take up in the grid using the `min` argument (`50%` is the default).
 
-Additionally you can optionally specify if the grid should be `fit` or `fill` using the `type` argument (`fill` is the default).
+Additionally, you can optionally specify if the grid should be `fit` or `fill` using the `type` argument (`fill` is the default).
 
-Just like any other grid component, chain the `gap()` method to put a gap between the grid items.
+Just like any other grid element, chain the `gap()` method to put a gap between the grid items.
 
 ```javascript
 GridStack([
@@ -193,7 +193,7 @@ A `ScrollView()` essentially abstracts this:
 </div>
 ```
 
-With `ScrollView()`, you either set a fixed height using the `height()` method, or put it inside of a fixed container. It has an optional argument after it's components `auto`, which by default is true and sets if the scrollbar should be shown always or automatically when needed.
+With `ScrollView()`, you either set a fixed height using the `height()` method or put it inside a fixed container. It has an optional argument after its elements: `auto`, which by default is `true` and sets if the scrollbar should be shown always or automatically when needed.
 
 ```javascript
 ScrollView([
