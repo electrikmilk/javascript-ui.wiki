@@ -22,7 +22,7 @@ Component()
 
 ### Nesting elements
 
-Some elements accept an array of elements as their argument which means that that element can nest elements inside itself.
+Most elements accept an array of elements as their first or second argument which means that that element can nest elements inside itself.
 
 ```javascript
 Div([
