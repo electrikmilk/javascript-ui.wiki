@@ -20,18 +20,9 @@ Component()
     .propertyMethod()
 ```
 
-## Arguments
+### Nesting elements
 
-Some components accept arguments, like `Text()`, `Hyperlink()`, `Button()`, etc. accept a text argument as a convenient shorthand to the `text()` method.
-
-```javascript
-Hyperlink("Link Text")
-    .url("https://example.com")
-```
-
-### Nesting components
-
-The other type of argument is an array of components which means that that component can nest components inside itself.
+Some elements accept an array of elements as their argument which means that that element can nest elements inside itself.
 
 ```javascript
 Div([
@@ -43,4 +34,16 @@ Resulting HTML:
 <div>
     <p>Text</p>
 </div>
+```
+
+## Argument only elements
+
+This may change in the future, but some elements only accept arguments, like `Text()`, `Hyperlink()`, `Button()`, etc. accept the most used attribute as a convenient shorthand
+
+**Example**
+
+The `Hyperlink()` element accepts optional text and URL arguments. While these can also be set using it's `url()` and `text()` methods, if all you need to do is set these common arguments, so there's no need to chain methods.
+
+```javascript
+Hyperlink("Link Text", "https://example.com")
 ```
