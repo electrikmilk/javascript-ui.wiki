@@ -18,7 +18,7 @@ jsUI.view([
 ]);
 ```
 
-To use the built-in components, simply import them.
+To use the built-in elements, simply import them.
 
 ```javascript
 import {Section, Text} from 'javascript-ui';
