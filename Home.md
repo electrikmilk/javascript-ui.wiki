@@ -8,35 +8,53 @@ Install via NPM:
 npm i javascript-ui
 ```
 
-Import and start with the `view()` function.
+At the base of jsUI is it's element abstraction built on top of the JavaScript DOM abstraction.
+
+Import and use the `view()` function to start.
 
 ```javascript
 import * as jsUI from 'javascript-ui';
 
 jsUI.view([
-	// components...
+    // components...
 ]);
 ```
 
-To use the built-in elements, simply import them.
+Import and use built-in elements based on standard HTML tags:
 
 ```javascript
-import {Section, Text} from 'javascript-ui';
-```
-
-## Set Accent and Icon
-
-jsUI has built-in functions to apply an accent color to the outlines, selection highlighting, and text cursor. It also has a function to apply an icon to the `apple-touch-icon` and `icon` `<link>` tags. The idea with jsUI, is that you touch as little CSS and HTML as possible.
-
-```javascript
-jsUI.accentColor('#924ff0');
-jsUI.icon('icon.png');
-
-// or after to the view() or router() function...
+import * as jsUI from 'javascript-ui';
+import {Section, Paragraph} from 'javascript-ui';
 
 jsUI.view([
-    // ...
-])
-    .accentColor('#924ff0')
-    .icon('icon.png');
+    Section([
+        Paragraph("Text")
+    ])
+]);
+```
+
+This results in the following HTML being added to the body:
+
+```html
+<section>
+    <p>Text</p>
+</section>
+```
+
+To add style, events, etc. you chain methods onto the element function.
+
+```javascript
+import * as jsUI from 'javascript-ui';
+import {Paragraph} from 'javascript-ui';
+
+jsUI.view([
+    Paragraph("Text")
+        .textColor("green")
+]);
+```
+
+Resulting in:
+
+```html
+<p style="color: green">Text</p>
 ```
