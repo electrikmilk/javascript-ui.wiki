@@ -15,10 +15,10 @@ jsUI.view([
 
 ## Styling
 
-To apply styles to a component, simply add the corresponding method using dot notation.
+To apply styles to an element, simply add the corresponding method using dot notation.
 
 ```javascript
-Component()
+Element()
     .propertyMethod()
 ```
 
