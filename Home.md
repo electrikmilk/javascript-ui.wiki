@@ -16,7 +16,7 @@ Import and use the `view()` function to start.
 import * as jsUI from 'javascript-ui';
 
 jsUI.view([
-    // components...
+    // nest elements...
 ]);
 ```
 
