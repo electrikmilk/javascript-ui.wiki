@@ -42,7 +42,7 @@ This may change in the future, but some elements only accept text arguments, lik
 
 **Example**
 
-The `Hyperlink()` element accepts optional text and URL arguments. While these can also be set using it's `url()` and `text()` methods, if all you need to do is set these common arguments, so there's no need to chain methods.
+The `Hyperlink()` element accepts optional text and URL arguments. While these can also be set using it's `url()` and `text()` methods, you can simply set these common arguments, so that there's generally no need to chain methods.
 
 ```javascript
 Hyperlink("Link Text", "https://example.com")
