@@ -36,9 +36,9 @@ Resulting HTML:
 </div>
 ```
 
-## Argument only elements
+## Non-nested elements
 
-This may change in the future, but some elements only accept arguments, like `Text()`, `Hyperlink()`, `Button()`, etc. accept the most used attribute as a convenient shorthand
+This may change in the future, but some elements only accept text arguments, like `Text()`, `Hyperlink()`, `Button()`, etc. accept the most used attribute(s) as their arguments for convenient shorthands.
 
 **Example**
 
