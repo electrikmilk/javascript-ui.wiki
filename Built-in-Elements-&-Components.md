@@ -8,7 +8,7 @@ Image('domo.png')
     .caption("Caption")
 ```
 
-Just renders to this:
+Renders to this:
 
 ```html
 <img src="domo.png" alt="Caption"/>
@@ -18,7 +18,7 @@ The methods you can chain off of these elements will either be general like `id(
 
 ---
 
-However, elements allow the opportunity to abstract things like dropdowns, spinners, stacks, views, etc.
+However, elements allow the opportunity to abstract things like dropdowns, but also allows for components (elements that incorporate HTML and CSS) like spinners, stacks, views, etc.
 
 ## Dropdown
 
