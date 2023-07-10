@@ -1,6 +1,6 @@
-## Components
+## Elements
 
-Components are functions stacked on top of each other in an array separated by commas.
+Elements are basically functions stacked on top of each other in an array separated by commas that each return a jsUI Element instance.
 
 ```javascript
 jsUI.view([
