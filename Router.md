@@ -15,6 +15,8 @@ jsUI.router([
 ]);
 ```
 
+The `view` parameter accepts an array of elements and/or components.
+
 ## Route Parameters
 
 ### `url`
