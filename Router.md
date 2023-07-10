@@ -41,7 +41,7 @@ Takes an array of jsUI elements and/or components, or just a single element or c
 
 ### `Hyperlink().route(name: string)`
 
-The `Hyperlink()` element has a `route()` method that takes a route name as its argument to assign the URL of the route with that name.
+The `Hyperlink()` element has a `route()` method that takes a route name as its argument to assign the URL of the route with that name as it’s URL.
 
 ### `route(name: string)`
 
