@@ -18,7 +18,7 @@ class CustomElement extends Element {
 }
 ```
 
-By extending `Element`, your element will inherit the standard methods that can be used on any `HTMLElement`. The CSS methods on every other Element will be added as well, as `Element` extends the `Style` class, but you can of course add your own methods to your class to add them for use with your element.
+By extending `Element`, the methods on every other Element will be available on your custom element.
 
 ## Multiple node element
 
@@ -28,10 +28,10 @@ If you need to create a group of elements for your element, use [document fragme
 import {Element} from 'javascript-ui';
 
 export function Custom() {
-	return new CustomComponent();
+	return new CustomElement();
 }
 
-class CustomComponent extends Element {
+class CustomElement extends Element {
 	constructor(name, options) {
 		const element = new DocumentFragment();
 		const tag = document.createElement('tag');
