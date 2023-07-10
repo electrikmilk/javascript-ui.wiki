@@ -20,6 +20,8 @@ The methods you can chain off of these elements will either be general like `id(
 
 However, elements also allow the opportunity to abstract things like dropdowns and allows for components (elements that incorporate HTML and CSS) like spinners, stacks, views, etc.
 
+# Elements
+
 ## Dropdown
 
 `<select>` and `<option>` tags are abstracted into the `Dropdown()` element.
@@ -103,9 +105,11 @@ Result:
 <label for="that">That</label></div>
 ```
 
+# Components
+
 ## Spinner
 
-`Spinner()` is a progress indicator element made using CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
+`Spinner()` is a progress indicator component made using not just HTML, but also CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
 
 ```javascript
 Spinner('30px', 'dodgerblue')
