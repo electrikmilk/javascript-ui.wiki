@@ -107,7 +107,7 @@ Result:
 
 ## TextEditor
 
-The `TextEditor()` component abstracts the `contenteditable` attribute.
+The `TextEditor()` element abstracts the `contenteditable` attribute.
 
 ```javascript
 TextEditor([
