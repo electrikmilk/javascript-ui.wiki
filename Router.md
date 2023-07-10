@@ -53,4 +53,4 @@ This function tells the router to change the current route to the route with tha
 
 ### `get(key: string)`
 
-This function returns url parameter value by key. (e.g. example.com/?key=value)
+This function returns URL parameter value by key. (e.g. example.com/?key=value). Returns false if the URL parameter does not exist.
