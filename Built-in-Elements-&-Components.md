@@ -105,23 +105,13 @@ Result:
 <label for="that">That</label></div>
 ```
 
-# Components
-
-## Spinner
-
-`Spinner()` is a progress indicator component made using not just HTML, but also CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
-
-```javascript
-Spinner('30px', 'dodgerblue')
-```
-
 ## TextEditor
 
-`TextEditor()` abstracts the `contenteditable` attribute.
+The `TextEditor()` component abstracts the `contenteditable` attribute.
 
 ```javascript
 TextEditor([
-    // Any component here is now editable
+    // Anything here is now editable
 ])
 ```
 
@@ -143,6 +133,16 @@ An `HSpacer()` takes up horizontal space.
 
 ```javascript
 HSpacer(number = 1)
+```
+
+# Components
+
+## Spinner
+
+`Spinner()` is a progress indicator component made using not just HTML, but also CSS. You can optionally specify a size (sets width and height) and a color for the primary part of the spinner. If no color is specified the accent color for your app is used.
+
+```javascript
+Spinner('30px', 'dodgerblue')
 ```
 
 ## Stacks
