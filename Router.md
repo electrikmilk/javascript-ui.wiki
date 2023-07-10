@@ -1,4 +1,6 @@
-jsUI comes with a built-in router to allow you to separate your views into javascript files like pages, with one javascript file dictating routes to the jsUI router. This router is meant to be paired with a server-side config that directs all traffic to an index.html file for jsUI to process the query.
+jsUI comes with a built-in router to allow you to separate your views into javascript files like pages, with one javascript file dictating routes to the jsUI router.
+
+**This router is meant to be paired with a server-side config that directs all traffic to an index.html file for jsUI to process the query.**
 
 ```javascript
 import * as jsUI from 'javascript-ui';
