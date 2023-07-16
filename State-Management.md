@@ -33,7 +33,7 @@ counter.get();
 Do something when the value of a store updates.
 
 ```javascript
-// Get the current value.
+// Run a function every time the store is updated.
 counter.model((newValue) => {
     // do something...
 });
