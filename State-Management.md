@@ -31,6 +31,15 @@ Get a store's value.
 counter.get();
 ```
 
+Do something when the value of the store updates.
+
+```javascript
+// Get the current value.
+counter.model((newValue) => {
+    // do something...
+});
+```
+
 ## Reactive element methods
 
 ### `.model(store, ?callback)`
