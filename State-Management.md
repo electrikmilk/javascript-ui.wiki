@@ -54,14 +54,14 @@ Element()
 // ...
 ```
 
-### `.show(store)`
+### `.if(store)`
 
 This will conditionally hide or show the element based on the evaluated value of a provided `store`.
 
 ```javascript
 // ...
 Element()
-    .show(store)
+    .if(store)
 // ...
 ```
 
