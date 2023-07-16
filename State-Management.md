@@ -9,14 +9,12 @@ Create a store.
 ```javascript
 import {store} from 'javascript-ui';
 
-store({optional initial value});
+const counter = store(0);
 ```
 
 Update a store's value.
 
 ```javascript
-const counter = store(0);
-
 // Set a new value.
 counter.set(1);
 
@@ -24,6 +22,13 @@ counter.set(1);
 counter.update((value) => {
     return value++;
 });
+```
+
+Get a store's value.
+
+```javascript
+// Get the current value.
+counter.get();
 ```
 
 ## Reactive element methods
