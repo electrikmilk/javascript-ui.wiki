@@ -1,0 +1,67 @@
+State management is built into jsUI to make a single element reactive to a `store()` using the `.model()` method on elements or by using the `Model()` component in your view to make multiple elements reactive.
+
+## Data Stores
+
+Stores are kind of like variables in that they keep track of a single value, however, they can be attached to element(s) so they can model the value and react when it updates. To update the value of the store, reference it and use the `.set()` or `.update()` methods.
+
+Create a store.
+
+```javascript
+import {store} from 'javascript-ui';
+
+store({optional initial value});
+```
+
+Update a store's value.
+
+```javascript
+const counter = store(0);
+
+// Set a new value.
+counter.set(1);
+
+// Set a new value based on the current value.
+counter.update((value) => {
+    return value++;
+});
+```
+
+## Reactive element methods
+
+### `.model(store, ?callback)`
+
+The `model()` method can be chained to any element to model the inner content of the element after the provided `store`. This can be handled automatically or manually by providing an optional `callback`, which will be provided the element and the new store value.
+
+```javascript
+// ...
+Element()
+    .model(myStore, (element, value) {
+        // ...
+    })
+// ...
+```
+
+### `.show(store)`
+
+This will conditionally hide or show the element based on the evaluated value of a provided `store`.
+
+```javascript
+// ...
+Element()
+    .show(store)
+// ...
+```
+
+## Model component
+
+The `Model()` component takes a `store` and a `callback` that is expected to return an array of elements. These elements will be re-rendered when the `store` value is updated.
+
+```javascript
+// ...
+Model(store, (value) => {
+    return [
+        // ...
+    ];
+})
+// ...
+```
