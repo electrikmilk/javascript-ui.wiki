@@ -20,7 +20,7 @@ counter.set(1);
 
 // Set a new value based on the current value.
 counter.update((value) => {
-    return value++;
+    return ++value;
 });
 ```
 
