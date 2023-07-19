@@ -61,7 +61,7 @@ class CustomElement extends Element {
 		const element = document.createElement('tag');
 		super(element);
 		this.element = element;
-                this.components = elements;
+                this.elements = elements;
 	}
 }
 ```
