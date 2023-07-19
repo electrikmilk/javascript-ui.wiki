@@ -169,6 +169,16 @@ VStack([
 ])
 ```
 
+### FlexContent
+
+A `FlexContent()` is similar to a `VStack()` except that it uses flex instead of grid. This means elements are not only stacked inline with each other evenly but the placement of this can be easily edited using flexbox methods.
+
+```javascript
+FlexContent([
+    // ...
+])
+```
+
 ### GridStack
 
 A `GridStack()` stacks elements inside of it in a grid. This means elements are stacked inline with each other evenly.
