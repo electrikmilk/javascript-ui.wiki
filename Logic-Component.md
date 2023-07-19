@@ -17,7 +17,7 @@ This component provides methods of adding conditional rendering logic.
 ```javascript
 // ...
 Div([
-    If.True(variable === true, [
+    If.True((variable === true), [
         Paragraph("Hey! 'variable' evaluates to true :)")
     ])
     If.DeviceMobile([
