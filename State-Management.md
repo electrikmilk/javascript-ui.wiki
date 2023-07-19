@@ -68,7 +68,7 @@ Element()
 
 ## Model component
 
-The `Model()` component takes a `store` and a `callback` that is expected to return an array of elements. These elements will be re-rendered when the `store` value is updated.
+The `Model()` component takes a `store` and a `callback` that is expected to return a single element or component or an array of elements or components. These elements will be re-rendered when the `store` value is updated.
 
 ```javascript
 // ...
