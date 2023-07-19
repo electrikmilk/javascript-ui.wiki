@@ -9,6 +9,7 @@ Create a store.
 ```javascript
 import {store} from 'javascript-ui';
 
+// Create a store with an initial value of 0.
 const counter = store(0);
 ```
 
