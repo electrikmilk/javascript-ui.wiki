@@ -26,6 +26,16 @@ jsUI.globalStyle('input, textarea')
 	.font('system');
 ```
 
+## Select element
+
+```javascript
+jsUI.select('.selector')
+	.rounded('5px')
+	.border('#c7c7c7', '2px')
+	.paddings(['8px', '5px'])
+	.font('system');
+```
+
 ## Repurpose components
 
 You can also create custom components that return a customized version of another component.
