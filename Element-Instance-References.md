@@ -10,7 +10,5 @@ Element()
 Get it later using the `ref()` function.
 
 ```javascript
-// ...
 ref("myReference"); // returns element instance.
-// ...
 ```
