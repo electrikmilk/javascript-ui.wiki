@@ -2,39 +2,28 @@ This component provides methods of adding conditional rendering logic.
 
 ## If
 
-`If` is an object with the following methods
-
-- `True(condition, components)`
-- `False(condition, components)`
-- `DeviceMobile(components)`
-- `DeviceNotMobile(components)`
-- `DeviceSmall(components)`
-- `DeviceMedium(components)`
-- `DeviceLarge(components)`
+`If` is a simple conditional component.
 
 **Example:**
 
 ```javascript
 // ...
 Div([
-    If.True((variable === true), [
+    If(variable, [
         Paragraph("Hey! 'variable' evaluates to true :)")
     ]),
-    If.DeviceMobile([
-        Paragraph("Hello, Mobile User :)")
-    ])
 ]),
 // ...
 ```
 
-You can add `else` and `elseif` to `.True(...)` and `.False(...)`.
+You can add `Else` and `ElseIf` methods to chain conditional logic.
 
 **Example:**
 
 ```javascript
 // ...
 Div([
-    If.True((variable === true), [
+    If(variable, [
         Paragraph("Hey! 'variable' evaluates to true :)")
     ]).Else([
         Paragraph("Hey! 'variable' evaluates to false :(")
@@ -46,9 +35,9 @@ Div([
 ```javascript
 // ...
 Div([
-    If.True((variable === true), [
+    If(variable, [
         Paragraph("Hey! 'variable' evaluates to true :)")
-    ]).ElseIf((variable === false), [
+    ]).ElseIf(variable === "hello, world!", [
         Paragraph("Hey! 'variable' evaluates to false :(")
     ])
 ]),
@@ -73,4 +62,20 @@ Div([
     .EndSwitch()
 ]),
 // ...
+```
+
+## Device
+
+`Device` is an object with the following methods
+
+- `Mobile(components)`
+- `Mobile(components)`
+- `Small(components)`
+- `Medium(components)`
+- `Large(components)`
+
+```
+Device.Mobile([
+    Paragraph("Hello, Mobile User :)")
+])
 ```
