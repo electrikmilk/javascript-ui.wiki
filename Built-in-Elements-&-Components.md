@@ -20,7 +20,7 @@ The methods you can chain off of these elements will either be general like `id(
 
 However, elements also allow the opportunity to abstract things like dropdowns and allows for components (elements that incorporate HTML and CSS) like spinners, stacks, views, etc.
 
-# Elements
+# Components
 
 ## Dropdown
 
