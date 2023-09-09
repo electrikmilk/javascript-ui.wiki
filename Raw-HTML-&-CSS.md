@@ -37,6 +37,9 @@ If you really need to type in some raw HTML, since many elements like `Paragraph
 The `HTML()` component renders the HTML string in place, it will not be nested in a `</div>` or `</span>` wrapper.
 
 ```javascript
+import * as jsUI from 'javascript-ui';
+import {HTML} from 'javascript-ui';
+
 jsUI.view([
     // ...
     HTML('<p style="text-color: red">Hello, World!</p>')
