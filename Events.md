@@ -11,23 +11,23 @@ Element()
 
 ## Interaction Events
 
-- `onLoad( (c) => c )`
-- `onClick( (c) => c )`
-- `onChange( (c) => c )`
-- `onHover( (c) => c, (c) => c )` - Callbacks for the mouse entering and leaving
-- `onFocus( (c) => c )`
-- `onBlur( (c) => c )`
-- `onDoubleClick( (c) => c )`
-- `onError( (c) => c )`
-- `onKeypress( (c) => c )` - Meant for use with the `TextInput()`, `TextBox()`, etc.
+- `onLoad( (e) => e )`
+- `onClick( (e) => e )`
+- `onChange( (e) => e )`
+- `onHover( (e) => e, (e) => e )` - Callbacks for the mouse entering and leaving
+- `onFocus( (e) => e )`
+- `onBlur( (e) => e )`
+- `onDoubleClick( (e) => e )`
+- `onError( (e) => e )`
+- `onKeypress( (e) => e )` - Meant for use with the `TextInput()`, `TextBox()`, etc.
 
 ## Screen Size Events
 
 These events are triggered by screen size changes using standard screen size ratios.
 
-- `onDeviceSmall( (c) => c )`
-- `onDeviceMedium( (c) => c )`
-- `onDeviceLarge( (c) => c )`
+- `onDeviceSmall( (e) => e )`
+- `onDeviceMedium( (e) => e )`
+- `onDeviceLarge( (e) => e )`
 
 ## State Selectors
 
