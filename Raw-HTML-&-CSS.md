@@ -21,7 +21,7 @@ Element()
 
 ## Custom HTML
 
-If you need to drill in further and apply your own raw HTML to the page, use the `Tag()` component. It takes an HTML tag as its argument. To apply custom attributes to the element, use the `attribute()` method.
+If you need to render a custom HTML tag, use the `Tag()` component. It takes a valid HTML tag as its argument. To apply custom attributes to the element, use the `.attribute()` method.
 
 ```javascript
 Tag('div')
