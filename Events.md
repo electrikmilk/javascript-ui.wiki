@@ -1,10 +1,10 @@
 Events are on all elements and allow you to trigger something when an event occurs for the element.
 
-The returned `c` is the element, meaning you can chain methods to this element that will be triggered when the event fires.
+The returned `e` is the element, meaning you can chain methods to this element that will be triggered when the event fires.
 
 ```javascript
 Element()
-    .onClick( (c) => c
+    .onClick( (e) => e
         .rotate()
     )
 ```
