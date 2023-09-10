@@ -5,7 +5,9 @@ This is for features that are not yet implemented in jsUI, but also for custom H
 If you need to drill in further and apply your own raw CSS to the page, use the `addCSS()` function.
 
 ```javascript
-jsUI.addCSS({
+import {addCSS} from 'javascript-ui';
+
+addCSS({
     'selector': {
         'property': 'value'
     }
@@ -37,10 +39,9 @@ If you really need to type in some raw HTML, since many elements like `Paragraph
 The `HTML()` component renders the HTML string in place, it will not be nested in a `</div>` or `</span>` wrapper.
 
 ```javascript
-import * as jsUI from 'javascript-ui';
-import {HTML} from 'javascript-ui';
+import {view, HTML} from 'javascript-ui';
 
-jsUI.view([
+view([
     // ...
     HTML('<p style="text-color: red">Hello, World!</p>')
     //...
@@ -50,7 +51,7 @@ jsUI.view([
 The `.html()` method sets the `innerHTML` of the element or a component's main element.
 
 ```javascript
-jsUI.view([
+view([
     // ...
     Div()
         .html('<p style="text-color: red">Hello, World!</p>');
