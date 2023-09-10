@@ -19,21 +19,25 @@ router([
 If you want to apply styles to every instance of a component like you would in CSS, but using the style methods, use the `globalStyle()` function.
 
 ```javascript
-jsUI.globalStyle('input, textarea')
-	.rounded('5px')
-	.border('#c7c7c7', '2px')
-	.paddings(['8px', '5px'])
-	.font('system');
+import { globalStyle } from 'javascript-ui';
+
+globalStyle('input, textarea')
+    .rounded('5px')
+    .border('#c7c7c7', '2px')
+    .paddings(['8px', '5px'])
+    .font('system');
 ```
 
 ## Select element
 
 ```javascript
-jsUI.select('.selector')
-	.rounded('5px')
-	.border('#c7c7c7', '2px')
-	.paddings(['8px', '5px'])
-	.font('system');
+import { select } from 'javascript-ui';
+
+select('.selector')
+    .rounded('5px')
+    .border('#c7c7c7', '2px')
+    .paddings(['8px', '5px'])
+    .font('system');
 ```
 
 ## Repurpose components
@@ -46,7 +50,7 @@ import {Button} from 'javascript-ui';
 
 export function CustomButton(label) {
     return Button(label)
-    	       .rounded('5px')
+               .rounded('5px')
 	       .border('#c7c7c7', '2px')
 	       .paddings(['8px', '5px'])
 	       .font('system')
@@ -58,11 +62,11 @@ export function CustomButton(label) {
 
 `index.js`:
 ```javascript
-import * as jsUI from 'javascript-ui';
+import {view} from 'javascript-ui';
 import {CustomButton} from 'CustomButton.js'
 
 window.onload = () => {
-	jsUI.view([
+	view([
             CustomButton('Button Text')
             // ...
         ])
