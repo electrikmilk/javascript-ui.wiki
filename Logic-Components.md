@@ -1,4 +1,4 @@
-This component provides methods of adding conditional rendering logic.
+This component provides methods for adding conditional logic.
 
 ## If
 
