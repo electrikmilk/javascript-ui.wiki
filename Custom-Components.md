@@ -14,11 +14,11 @@ export default [
 
 `main.js`:
 ```javascript
-import * as jsUI from 'javascript-ui';
+import {view} from 'javascript-ui';
 import * as Nav from './nav.js'
 
 window.onload = () => {
-    jsUI.view([
+    view([
         Nav,
         Section([
             // ..
