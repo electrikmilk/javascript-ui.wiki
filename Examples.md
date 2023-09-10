@@ -51,7 +51,7 @@ import {
     TextInput,
 } from 'javascript-ui';
 
-const items = store(['Test']);
+const items = store([]);
 const taskName = store();
 
 let ask = false;
