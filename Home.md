@@ -8,14 +8,14 @@ Install via NPM:
 npm i javascript-ui
 ```
 
-At the base of jsUI is it's element abstraction built on top of the JavaScript DOM abstraction.
+At the base of jsUI is its element abstraction built on top of the JavaScript DOM abstraction.
 
 Import and use the `view()` function to start.
 
 ```javascript
-import * as jsUI from 'javascript-ui';
+import {view} from 'javascript-ui';
 
-jsUI.view([
+view([
     // nest elements...
 ]);
 ```
@@ -23,10 +23,9 @@ jsUI.view([
 Import and use built-in elements based on standard HTML tags:
 
 ```javascript
-import * as jsUI from 'javascript-ui';
-import {Section, Paragraph} from 'javascript-ui';
+import {view, Section, Paragraph} from 'javascript-ui';
 
-jsUI.view([
+view([
     Section([
         Paragraph("Text")
     ])
@@ -44,10 +43,9 @@ This results in the following HTML being added to the body:
 To add style, events, etc. you chain methods onto the element function.
 
 ```javascript
-import * as jsUI from 'javascript-ui';
-import {Paragraph} from 'javascript-ui';
+import {view, Paragraph} from 'javascript-ui';
 
-jsUI.view([
+view([
     Paragraph("Text")
         .textColor("green")
 ]);
