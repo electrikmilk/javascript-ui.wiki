@@ -15,17 +15,11 @@ view([
         Paragraph([
             Text('Count is '),
             Bold().model(counter),
-        ]).created(e => {
-            console.log(e, 'created');
-        }).mounted(e => {
-            console.log(e, 'mounted');
-        }),
+        ]),
         Button('+').onClick(() => {
             counter.update((value) => {
                 return ++value;
             });
-        }).model(counter, (element, newValue) => {
-            element.borderWidth(newValue + 'px');
         }),
     ]).gap('0 10px'),
 ]);
@@ -67,7 +61,7 @@ view([
                 return items;
             });
         }),
-    ]).tabIndex(2).gap('10px'),
+    ]).gap('10px'),
     Model(items, (tasks) => {
         return [
             List([
@@ -75,9 +69,7 @@ view([
                     return [
                         ListItem([
                             FlexContent([
-                                Div([
-                                    Text(value),
-                                ]).fitWidth(),
+                                Div(value).fitWidth(),
                                 Button('Remove').onClick(() => {
                                     items.update((items) => {
                                         items.splice(key, 1);
