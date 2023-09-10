@@ -99,7 +99,7 @@ ForEach(items, (value, key, index) => {
 `Device` is an object with the following methods
 
 - `Mobile(components)`
-- `Mobile(components)`
+- `NotMobile(components)`
 - `Small(components)`
 - `Medium(components)`
 - `Large(components)`
