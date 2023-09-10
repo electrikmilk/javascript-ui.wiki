@@ -3,12 +3,12 @@ jsUI comes with a built-in router to allow you to separate your views into javas
 **This router is meant to be paired with a server-side config that directs all traffic to an index.html file for jsUI to process the query.**
 
 ```javascript
-import * as jsUI from 'javascript-ui';
+import {router} from 'javascript-ui';
 import home from './views/home.js';
 import page1 from './views/page1.js';
 import page2 from './views/page2.js';
 
-jsUI.router([
+router([
     {url: '/', title: 'Home', name: 'home', view: home},
     {url: '/page1', title: 'Page 1',  name: 'page1', view: page1},
     {url: '/page2', title: 'Page 2', name: 'page2', view: page2}
