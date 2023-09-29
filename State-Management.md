@@ -79,3 +79,62 @@ Model(store, (value) => {
 })
 // ...
 ```
+
+## Store files
+
+Here is an example of a "store file" using the store object.
+
+We export the store for use in model methods or updating the store value and we also provide a default export for rendering the modeled data by default. This also reacts to the store being updated in the same file and sends a request to update the value in the database. 
+
+```
+import {store, Text} from 'javascript-ui';
+
+export const counter = store(0);
+
+window.onload = () => {
+    fetch('/counter/get').then(response => {
+        counter.set(response);
+        counter.model(newValue => {
+            if (newValue !== counter.get()) {
+                fetch('/counter/update', {
+                    count: newValue,
+                }).then(response => {
+                    if (response.statusCode !== 200) {
+                        throw new Error('Unable to save value');
+                    }
+                });
+            }
+        });
+    });
+};
+
+export default [
+    Text().model(counter),
+];
+```
+
+We can then reference this in two ways.
+
+### Using it's default export
+
+This will render text of the store value or whatever you want to export by default for this store.
+
+```javascript
+import counter from './stores/counter.js';
+
+view([
+    counter,
+    // ...
+]);
+```
+
+Or reference the store for a model:
+
+```javascript
+import {counter} from './stores/counter.js';
+
+view([
+    Text().model(counter),
+    // ...
+]);
+```
