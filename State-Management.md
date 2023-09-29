@@ -86,7 +86,7 @@ Here is an example of a "store file" using the store object.
 
 We export the store for use in model methods or updating the store value and we also provide a default export for rendering the modeled data by default. This also reacts to the store being updated in the same file and sends a request to update the value in the database. 
 
-```
+```javascript
 import {store, Text} from 'javascript-ui';
 
 export const counter = store(0);
