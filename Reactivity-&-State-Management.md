@@ -6,7 +6,7 @@ Some reactivity comes from the element event methods, but this adds reactivity b
 
 Stores are kind of like variables in that they keep track of a single value, however, they can be attached to element(s) so they can model the value and react when it updates. To update the value of the store, reference it and use the `.set()` or `.update()` methods.
 
-Create a store.
+**Create a store:**
 
 ```javascript
 import {store} from 'javascript-ui';
@@ -15,7 +15,7 @@ import {store} from 'javascript-ui';
 const counter = store(0);
 ```
 
-Update a store's value.
+**Update a store's value:**
 
 ```javascript
 // Set a new value.
@@ -27,13 +27,13 @@ counter.update((value) => {
 });
 ```
 
-Get a store's current value.
+**Get a store's current value:**
 
 ```javascript
 counter.get();
 ```
 
-Do something when the value of a store updates.
+**Do something when the value of a store updates:**
 
 ```javascript
 // Run a function every time the store is updated.
