@@ -5,10 +5,10 @@ Create a file that exports an array of elements to create a component you can us
 import {Header,Text} from 'javascript-ui';
 
 export default [
-	Header([
-		Image('logo.png')
-	])
-]
+    Header([
+        Image('logo.png')
+    ]),
+];
 ```
 
 
@@ -22,7 +22,7 @@ window.onload = () => {
         Nav,
         Section([
             // ..
-        ])
-    ])
+        ]),
+    ]),
 };
 ```
