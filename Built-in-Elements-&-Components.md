@@ -1,6 +1,6 @@
 Many of the built-in elements parallel a native HTML tag. Liberties are taken with naming elements and their methods, but most parallel the official specifications.
 
-So this:
+**So this:**
 
 ```javascript
 // Note that Image() excepts the most common attribute as its argument, src. However, the corresponding src() method is still available.
@@ -8,7 +8,7 @@ Image('domo.png')
     .caption("Caption")
 ```
 
-Renders to this:
+**Renders to this:**
 
 ```html
 <img src="domo.png" alt="Caption"/>
@@ -31,7 +31,7 @@ Dropdown({
 })
 ```
 
-Result:
+**Result:**
 
 ```html
 <select>
@@ -55,7 +55,7 @@ Dropdown({
 })
 ```
 
-Result:
+**Result:**
 
 ```html
 <select>
@@ -86,7 +86,7 @@ CheckBoxGroup({
 })
 ```
 
-Result:
+**Result:**
 
 ```html
 
