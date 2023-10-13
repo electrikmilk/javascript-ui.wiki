@@ -44,9 +44,6 @@ import {
 const items = store([]);
 const taskName = store();
 
-let ask = false;
-let n = 5;
-
 view([
     FlexContent([
         TextInput().placeholder('Enter a task...').model(taskName).fitWidth(),
