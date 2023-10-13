@@ -5,7 +5,7 @@ Elements are basically functions stacked on top of each other in an array separa
 Components are considered elements that include their own CSS, such as `Spinner()`, or are simply a proxy to return elements, such as `If` and `Repeat`.
 
 ```javascript
-jsUI.view([
+view([
     Element(),
     Component(),
     // …
