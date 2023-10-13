@@ -1,5 +1,7 @@
 State management is built into jsUI to make a single element reactive to a `store()` using the `.model()` method on elements or by using the `Model()` component in your view to make multiple elements reactive.
 
+Some reactivity comes from the element event methods, but this adds reactivity based on data.
+
 ## Data Stores
 
 Stores are kind of like variables in that they keep track of a single value, however, they can be attached to element(s) so they can model the value and react when it updates. To update the value of the store, reference it and use the `.set()` or `.update()` methods.
