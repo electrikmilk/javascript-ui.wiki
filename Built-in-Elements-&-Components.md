@@ -16,11 +16,9 @@ Renders to this:
 
 The methods you can chain off of these elements will either be general like `id()`, or specific to that element like `src()` for example.
 
----
-
-However, elements also allow the opportunity to abstract things like dropdowns and allows for components (elements that incorporate HTML and CSS) like spinners, stacks, views, etc.
-
 # Components
+
+Elements also allow the opportunity to abstract things like dropdowns to create what we call components (elements that incorporate HTML and CSS like spinners, stacks, views, etc., or abstract an element).
 
 ## Dropdown
 
