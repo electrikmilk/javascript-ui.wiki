@@ -30,10 +30,12 @@ globalStyle('input, textarea')
 
 ## Select element
 
+Create a JavaScript UI Element instance using a custom selector.
+
 ```javascript
 import { select } from 'javascript-ui';
 
-select('.selector')
+select('.selector#id')
     .rounded('5px')
     .border('#c7c7c7', '2px')
     .paddings(['8px', '5px'])
