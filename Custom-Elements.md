@@ -6,15 +6,15 @@ Elements are simply exported functions that pass a class instance that extends t
 import {Element} from 'javascript-ui';
 
 export function Custom() {
-	return new CustomElement();
+    return new CustomElement();
 }
 
 class CustomElement extends Element {
-	constructor() {
-		const element = document.createElement('tag');
-		super(element);
-		this.element = element;
-	}
+    constructor() {
+        const element = document.createElement('tag');
+        super(element);
+        this.element = element;
+    }
 }
 ```
 
@@ -28,18 +28,19 @@ If you need to create a group of elements for your element, use [document fragme
 import {Element} from 'javascript-ui';
 
 export function Custom() {
-	return new CustomElement();
+    return new CustomElement();
 }
 
 class CustomElement extends Element {
-	constructor(name, options) {
-		const element = new DocumentFragment();
-		const tag = document.createElement('tag');
-		element.append(tag);
-                // and so on...
-		super(element);
-		this.element = element;
-	}
+    constructor(name, options) {
+        const element = new DocumentFragment();
+        const tag = document.createElement('tag');
+        element.append(tag);
+
+        // and so on...
+        super(element);
+        this.element = element;
+    }
 }
 ```
 
@@ -53,15 +54,15 @@ To create an element that can contain other elements, simply accept an `elements
 import {Element} from 'javascript-ui';
 
 export function Custom(elements) {
-	return new CustomElement(elements);
+    return new CustomElement(elements);
 }
 
 class CustomElement extends Element {
-	constructor(elements) {
-		const element = document.createElement('tag');
-		super(element);
-		this.element = element;
-                this.elements = elements;
-	}
+    constructor(elements) {
+        const element = document.createElement('tag');
+        super(element);
+        this.element = element;
+        this.elements = elements;
+    }
 }
 ```
