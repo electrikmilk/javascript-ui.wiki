@@ -8,18 +8,14 @@ const counter = store(0);
 view([
     FlexContent([
         Button('-').onClick(() => {
-            counter.update((value) => value - 1);
-        }).model(counter, (element, newValue) => {
-            element.borderWidth(newValue + 'px');
+            counter.update((value) => --value);
         }),
         Paragraph([
             Text('Count is '),
             Bold().model(counter),
         ]),
         Button('+').onClick(() => {
-            counter.update((value) => {
-                return ++value;
-            });
+            counter.update((value) => ++value);
         }),
     ]).gap('0 10px'),
 ]);
