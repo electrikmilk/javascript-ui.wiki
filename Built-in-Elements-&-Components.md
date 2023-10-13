@@ -1,4 +1,4 @@
-Many of the elements in jsUI parallel a native HTML tag. Liberties are taken with naming elements and their methods, but most parallel the official specifications.
+Many of the built-in elements parallel a native HTML tag. Liberties are taken with naming elements and their methods, but most parallel the official specifications.
 
 So this:
 
