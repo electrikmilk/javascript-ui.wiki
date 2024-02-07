@@ -1,7 +1,15 @@
 # Counter
 
 ```javascript
-import {view, Bold, Button, FlexContent, Paragraph, store, Text} from 'javascript-ui';
+import {
+     view,
+     Bold,
+     Button,
+     FlexContent,
+     Paragraph,
+     store,
+     Text
+} from 'javascript-ui';
 
 const counter = store(0);
 
@@ -46,7 +54,9 @@ const taskName = store();
 
 view([
     FlexContent([
-        TextInput().placeholder('Enter a task...').model(taskName).fitWidth(),
+        TextInput()
+            .placeholder('Enter a task...')
+            .model(taskName).fitWidth(),
         Button('Add').onClick(() => {
             items.update((items) => {
                 items.push(taskName.get());
