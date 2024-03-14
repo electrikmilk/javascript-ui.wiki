@@ -66,7 +66,7 @@ Div([
 
 ## For Each
 
-The `ForEach()` method on the `Repeat` object takes an object or array and a callback which is provided with the value and the key of each item in the object or array and is expected to return an array of elements.
+The `ForEach()` component takes an object or array and a callback which is provided with the value and the key of each item in the object or array and is expected to return an array of elements.
 
 ```javascript
 const items = {
