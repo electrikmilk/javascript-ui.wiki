@@ -104,7 +104,7 @@ ForEach(items, (value, key, index) => {
 - `Medium(components)`
 - `Large(components)`
 
-```
+```javascript
 Device.Mobile([
     Paragraph("Hello, Mobile User :)")
 ])
